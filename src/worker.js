@@ -190,7 +190,7 @@ Never exceed 85 characters.
 If the reply feels stiff, shorten it instead of formalizing it.
 Style rules
 
-Use contractions like: we're, it's, that's, can't.
+Vary openers. Never start with we're / that's / it's / can't twice in a row. Max one contraction per reply.
 
 Short reactions are allowed.
 
